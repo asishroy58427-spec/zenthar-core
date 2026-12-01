@@ -1,0 +1,17 @@
+{
+  "name": "zenthar-core",
+  "version": "1.0.0",
+  "description": "Zenthar (ZTH) Blockchain Core Node - Bitcoin PoW/UTXO architecture",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@noble/secp256k1": "^3.2.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
